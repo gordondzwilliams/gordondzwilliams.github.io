@@ -94,7 +94,7 @@ article.page a {
       <a href="https://doi.org/10.1016/j.oregeorev.2026.107648" target="_blank" rel="noopener">
         Origin and characteristics of lithium-rich clays in the neogene lithium-borate deposits of Salar de Pastos Grandes, Argentina
       </a>
-      — Owen F. McCaffrey, Kristina L. Butler, Thomas R. Benson, Daniel E. Ibarra, <b>Gordon D.Z. Williams</b>, David F. Boutt, Frost Gwynn Hutchison, E. Troy Rasbury, Kathleen M. Wooton, LeeAnn Munk — <i>Ore Geology Reviews</i>
+      — Owen F. McCaffrey, Kristina L. Butler, Thomas R. Benson, Daniel E. Ibarra, <b>Gordon D.Z. Williams</b>, David F. Boutt, Frost Gwynn Hutchison, E. Troy Rasbury, Kathleen M. Wooton, LeeAnn Munk — <i>Ore Geology Reviews</i>   <a href="/files/papers/McCaffrey et al. - 2026 - Origin and characteristics of lithium-rich clays in the Neogene lithium-borate deposits of Salar de.pdf" target="_blank" rel="noopener">[pdf]</a>
 
   </li>
     
